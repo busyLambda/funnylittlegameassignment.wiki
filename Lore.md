@@ -1,4 +1,4 @@
-# A játék története
+# Az Ephemeral Valor története
 
 ## Prológus: Az elfeledett királyság
 
