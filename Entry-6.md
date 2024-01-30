@@ -1,4 +1,4 @@
-# Ötlet Tökéletesítése
+# A játék nem játékol
 
 A játék fejlesztése során folyamatosan optimalizáltuk az ugrásokat annak érdekében, hogy a játékos ne tudja azokat kihagyni. A platformokon való haladásnak mostantól megfelelő kihívást nyújt, így fokozva a játékmenet élményét.
 

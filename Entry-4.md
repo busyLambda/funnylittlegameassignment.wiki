@@ -1,4 +1,4 @@
-# Ötlet Tökéletesítése
+# Továbbra is nagy development
 
 A játék fejlesztése során választottunk egy nyílt forráskódú játékmotort, a Godot-ot, mivel rendkívül performáns, és alkalmas mind 2D, mind 3D játékok tervezésére. A játékmenetet platformer stílusúra terveztük, mivel ez könnyen megvalósítható és mégis szórakoztató játékmenetet kínál.
 
